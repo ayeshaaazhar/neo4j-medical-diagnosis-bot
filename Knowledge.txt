@@ -1,0 +1,25 @@
+Flu has symptoms Fever, Cough, Body Aches, Fatigue.
+Diabetes has symptoms Increased Thirst, Frequent Urination, Fatigue, Blurred Vision.
+Hypertension has symptoms Headache, Dizziness, Blurred Vision, Chest Pain.
+Asthma has symptoms Wheezing, Shortness of Breath, Chest Tightness, Cough.
+Migraine has symptoms Severe Headache, Nausea, Sensitivity to Light, Vomiting.
+Pneumonia has symptoms Chest Pain, Cough, Fever, Shortness of Breath.
+Arthritis has symptoms Joint Pain, Stiffness, Swelling, Reduced Range of Motion.
+Anemia has symptoms Fatigue, Pale Skin, Dizziness, Shortness of Breath.
+Gastritis has symptoms Stomach Pain, Nausea, Bloating, Vomiting.
+Bronchitis has symptoms Cough, Mucus Production, Fatigue, Chest Discomfort.
+COVID-19 has symptoms Fever, Cough, Shortness of Breath, Loss of Taste, Fatigue.
+Malaria has symptoms High Fever, Chills, Sweating, Headache.
+Tuberculosis has symptoms Persistent Cough, Weight Loss, Night Sweats, Chest Pain.
+Dengue has symptoms High Fever, Severe Headache, Joint Pain, Rash.
+Hepatitis has symptoms Jaundice, Abdominal Pain, Fatigue, Dark Urine.
+Cholera has symptoms Severe Diarrhea, Dehydration, Vomiting, Muscle Cramps.
+Typhoid has symptoms Prolonged Fever, Weakness, Stomach Pain, Headache.
+Meningitis has symptoms Stiff Neck, Severe Headache, Fever, Confusion.
+Stroke has symptoms Sudden Numbness, Confusion, Difficulty Speaking, Vision Problems.
+Heart Attack has symptoms Chest Pain, Shortness of Breath, Nausea, Cold Sweat.
+Kidney Stones has symptoms Severe Pain, Blood in Urine, Nausea, Frequent Urination.
+Appendicitis has symptoms Abdominal Pain, Nausea, Fever, Loss of Appetite.
+Chickenpox has symptoms Itchy Rash, Fever, Fatigue, Loss of Appetite.
+Measles has symptoms Red Rash, Fever, Cough, Runny Nose.
+Mumps has symptoms Swollen Glands, Fever, Headache, Muscle Aches.
